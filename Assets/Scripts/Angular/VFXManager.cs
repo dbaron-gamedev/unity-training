@@ -5,6 +5,7 @@ public class VFXManager : MonoBehaviour
     [SerializeField] private ParticleSystem ps;
     [SerializeField] private Torque torqueScript;
     [SerializeField] private float particleMultiplier;
+    [SerializeField] private float colorTransitionLenght;
    
     void Start()
     {
@@ -28,9 +29,9 @@ public class VFXManager : MonoBehaviour
        
         var emission = ps.emission;
         var main = ps.main;
-        var color =ps.main.startColor;
+      
         
-       main.startColor =Color.Lerp(baseColor, finalColor, angularVelocity/10 );
+       main.startColor =Color.Lerp(baseColor, finalColor, angularVelocity/colorTransitionLenght );
         emission.rateOverTime = angularVelocity *  particleMultiplier;
     }
 }
