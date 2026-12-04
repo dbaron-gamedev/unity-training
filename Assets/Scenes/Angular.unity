@@ -158,7 +158,6 @@ MonoBehaviour:
   angularAcceleration: 0
   angularVelocity: 0
   angle: 0
-  _material: {fileID: 2100000, guid: 5b3ae2128c14b7e49baee0889072dad7, type: 2}
 --- !u!64 &37629169
 MeshCollider:
   m_ObjectHideFlags: 0
@@ -1723,7 +1722,6 @@ MonoBehaviour:
   angularAcceleration: 0
   angularVelocity: 0
   angle: 0
-  _material: {fileID: 0}
 --- !u!64 &955178259
 MeshCollider:
   m_ObjectHideFlags: 0
@@ -2828,7 +2826,7 @@ ParticleSystemRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 10301, guid: 0000000000000000f000000000000000, type: 0}
+  - {fileID: 2100000, guid: db2db36002d8b0b448b4c651cab0c1a6, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -8948,7 +8946,6 @@ MonoBehaviour:
   angularAcceleration: 0
   angularVelocity: 0
   angle: 0
-  _material: {fileID: 0}
 --- !u!43 &1542725579
 Mesh:
   m_ObjectHideFlags: 0

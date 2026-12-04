@@ -21,7 +21,7 @@ public class Torque : MonoBehaviour
     [Tooltip("Angular displacement (rad)")]
     public float angle = 0f;
     
-    public Material _material;
+    private Material _material;
 
     private void Start()
     {
