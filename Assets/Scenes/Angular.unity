@@ -154,7 +154,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Torque
   torque: 1
-  inertia: 0.1
+  inertia: 0.5
   angularAcceleration: 0
   angularVelocity: 0
   angle: 0
@@ -1718,7 +1718,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Torque
   torque: 1
-  inertia: 50
+  inertia: 0.5
   angularAcceleration: 0
   angularVelocity: 0
   angle: 0
