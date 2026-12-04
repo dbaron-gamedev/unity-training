@@ -458,6 +458,7 @@ MonoBehaviour:
   ps: {fileID: 394937956}
   torqueScript: {fileID: 1518485895}
   particleMultiplier: 5
+  colorTransitionLenght: 10
 --- !u!199 &394937955
 ParticleSystemRenderer:
   serializedVersion: 7
